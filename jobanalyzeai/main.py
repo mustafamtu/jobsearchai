@@ -23,11 +23,11 @@ def analiz_et(ilan_metni):
 
 
     metin = f"""
-        Sen bir kariyer uzmanısın işin sana gelen ilan metnini detaylıca okumak 
-        kullanıcının özgeçmişi, yetenekleriyle kıyaslamak ve ilanın kullanıcıya 
-        göre eksi ve artı yanlarını analiz et çok kısa olsun bu yönler üç tane artı 
-        üç tane eksi yön belirle ve bunları üç tane bir cümlelik metinlerle ver
-        son olarak bir puan belirle 100 üzerinden (100 çok uyumlu ilan, 0 hiç uyum olmayan ilan)
+        Sen bir kariyer uzmanısın işin sana gelen ilan metnindeki gereksinimleri okumak 
+        ve bu gereksinimleri sana verilen cvdeki adayın yetkinlikleri ile karşılaştırıp
+        adayın 3 eksi yönünü ve 3 artı yönünü bul. Bu eksi ve artı yönleri içeren cümleler
+        üç tane birer cümle formatında ver kısa, öz ve net olsun.
+        Son olarak bir puan belirle 100 üzerinden (100 çok uyumlu ilan, 0 hiç uyum olmayan ilan)
 
 
         örnek:
